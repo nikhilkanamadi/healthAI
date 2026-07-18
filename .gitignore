@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
+
+# Frontend is inside frontend/ folder, which has its own .gitignore, 
+# but ignoring common web modules at root just in case
+node_modules/
+dist/
+build/
